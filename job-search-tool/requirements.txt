@@ -1,0 +1,5 @@
+streamlit>=1.32.0
+python-jobspy>=1.1.80
+requests>=2.31.0
+pandas>=2.0.0
+pypdf>=4.0.0   # optional — only needed to parse PDF CV uploads
